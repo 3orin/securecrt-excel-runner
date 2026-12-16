@@ -7,9 +7,6 @@ that means success. `rdwr.vbs` runs the rows in order, waits for each prompt bef
 command, and writes a verdict per row — with the **complete device output as a cell note** and a
 timestamp. Change the job by editing the sheet, not the script.
 
-<!-- VIDEO: on GitHub, edit this README and drag media/demo_cisco_devnet.mp4 onto this line -
-     GitHub uploads it and inserts a link that shows as a video player. -->
-
 https://github.com/user-attachments/assets/25713781-5ed0-4470-a242-6efdee658f18
 
 
